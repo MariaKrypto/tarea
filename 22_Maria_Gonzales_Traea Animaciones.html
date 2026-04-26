@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Bob esponja</title>
+<style>
+body{
+    margin:0;
+     overflow:hidden;
+}
+.fondo{
+    position:relative;
+    width:100%;
+    height:100vh;
+    background:url("https://i.pinimg.com/originals/47/69/4b/47694b5b88432f460b253b5a1d23c2ab.jpg") no-repeat center;
+    background-size:cover;
+}
+.bob{
+    position:absolute;
+    width:180px;
+    top:300px;
+    left:0%;
+    animation:moverBob 4s infinite alternate linear;
+}
+.medusa{
+    position:absolute;
+    width:120px;
+    animation:moverMedusa 4.5s infinite alternate linear;
+}
+.m1{ top:50px;  animation-delay:0s;}
+.m2{ top:150px; animation-delay:0.1s;}
+.m3{ top:250px; animation-delay:0.2s; }
+.m4{ top:100px; animation-delay:0.3s; }
+.m5{ top:200px; animation-delay:0.4s; }
+@keyframes moverBob{
+    0%{
+        left:0%;
+        transform:scaleX(1);
+    }100%{
+        left:100%;
+        transform:scaleX(-1);
+    }
+}
+@keyframes moverMedusa{
+    0%{
+        left:0%;
+        transform:scaleX(1);
+    }
+    100%{
+        left:80%;
+        transform:scaleX(-1);
+    }
+}
+</style>
+</head>
+<body>
+<div class="fondo">
+     <img class="bob" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/73e7e895-ebb4-4062-bc47-cd0f3505b1ae/dfecjvx-1c339c05-3081-44c8-9b22-0306915822da.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi83M2U3ZTg5NS1lYmI0LTQwNjItYmM0Ny1jZDBmMzUwNWIxYWUvZGZlY2p2eC0xYzMzOWMwNS0zMDgxLTQ0YzgtOWIyMi0wMzA2OTE1ODIyZGEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Mrs6wXWq4Y2HabWfZvfHeP3kKfKYx7uANXWDS6TYpIc">
+    <img class="medusa m1" src="https://static.wikia.nocookie.net/bobesponja/images/3/3e/Medusa_stock_art_1.png">
+    <img class="medusa m2" src="https://static.wikia.nocookie.net/bobesponja/images/3/3e/Medusa_stock_art_1.png">
+    <img class="medusa m3" src="https://static.wikia.nocookie.net/bobesponja/images/3/3e/Medusa_stock_art_1.png">
+    <img class="medusa m4" src="https://static.wikia.nocookie.net/bobesponja/images/3/3e/Medusa_stock_art_1.png">
+    <img class="medusa m5" src="https://static.wikia.nocookie.net/bobesponja/images/3/3e/Medusa_stock_art_1.png">
+</div>
+</body>
+</html>
